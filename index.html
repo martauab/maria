@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema experimental para analizar excusas académicas de dudosa credibilidad">
+    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Excusómetro Molón</title>
+</head>
+
+<body>
+
+    <header>
+        <p>INSTITUTO DE ANÁLISIS DE EXCUSAS ACADÉMICAS</p>
+        <h1>EXCUSÓMETRO MOLÓN</h1>
+        <p>Porque “se me borró solo” merece un procedimiento científico.</p>
+    </header>
+
+    <nav>
+        <a href="#que-hacemos">Qué hacemos?</a>
+        <a href="#archivo">Archivo</a>
+        <a href="#protocolo">Protocolo</a>
+        <a href="#registro">Registrar excusa</a>
+        <a href="#estado">Estado</a>
+    </nav>
+
+    <main>
+
+        <section id="que-hacemos">
+            <h2>¿Qué hacemos aquí?</h2>
+
+            <p>
+                Analizamos excusas académicas mediante tecnología de dudosa fiabilidad,
+                criterios discutibles y una cantidad preocupante de café.
+            </p>
+
+            <p>
+                Nuestro objetivo es determinar si una excusa es razonable, sospechosa
+                o directamente patrimonio cultural del aula.
+            </p>
+        </section>
+
+        <section id="archivo">
+            <h2>Archivo de grandes clásicos</h2>
+
+            <p>
+                Después de años de investigación de campo, estas son algunas de las
+                especies más frecuentes:
+            </p>
+
+            <article class="excusa">
+                <figure class="foto-caso">
+                    <img src="fotos/puerta-con-llave.jpg" alt="Llave colgada en la cerradura de una puerta">
+                </figure>
+
+                <h3>Pensaba que habia cerrado la puerta con llave</h3>
+
+                <p>
+                    Ah no, si pedrí la llave de casa.
+                </p>
+
+                <a href="paginas/expediente.html">
+                    Abrir expediente X-404 →
+                </a>
+            </article>
+            <article class="excusa">
+                <figure class="foto-caso">
+                  <img src="fotos/perro-con-cable.jpg" alt="Perro mordiendo cables del ordenador">
+                </figure>
+                <h3>El perro se me ha comido el cable del ordenador</h3>
+                <p>El perro ha terminado en el veterinario</p>
+                <a href="paginas/expediente.html">Abrir expediente X-404</a>
+            </article>
+            <article class="excusa">
+                <figure class="foto-caso">
+                    <img src="fotos/mensaje-wasap.jpg" alt="Imagen sobre WhatsApp que no envía mensajes">
+                </figure>
+                <h3>No se me manda el mensaje de WhatsApp</h3>
+                <p>No tenia connexión a internet, no me había dado cuenta </p>
+            </article>
+
+            <!-- <ul>
+                <li>“Yo juraría que lo había subido.”</li>
+                <li>“En mi ordenador sí funcionaba.”</li>
+                <li>“GitHub estaba raro.”</li>
+                <li>“Pensaba que era para la semana que viene.”</li>
+                <li>“Lo tenía hecho, pero no encuentro el archivo.”</li>
+            </ul> -->
+        </section>
+
+        <section id="protocolo">
+            <h2>Protocolo oficial de análisis</h2>
+
+            <p>
+                Toda excusa que entra en nuestras instalaciones pasa por un
+                procedimiento extremadamente riguroso:
+            </p>
+
+            <ol>
+                <li>Escuchar la excusa manteniendo una expresión neutral.</li>
+                <li>Comprobar si contiene las palabras “GitHub”, “wifi” o “se borró”.</li>
+                <li>Evaluar el nivel de dramatismo.</li>
+                <li>Buscar contradicciones científicamente sospechosas.</li>
+                <li>Emitir un veredicto con autoridad completamente inventada.</li>
+            </ol>
+        </section>
+
+        <section id="registro">
+            <h2>Registrar una excusa</h2>
+            <p>Introduce los datos del incidente y evaluaremos la credibilidad del caso</p>
+            <form class="form-excusa" action="paginas/recibida.html">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input id="nombre" type="text" required minlength="2" max="50">
+                </div>
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" required id="email">
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente</label>
+                    <input type="date" id="fecha" required>
+                </div>
+                <div class="campo">
+                    <label for="drama">Nivel de dramatismo</label>
+                    <select name="drama" id="drama" required>
+                        <option value="">Selecciona un nivel</option>
+                        <option value="bajo">Bajo</option>
+                        <option value="medio">Preocupante</option>
+                        <option value="alto">Telenovela completa</option>
+                    </select>
+                </div>
+                <fieldset class="campo">
+                    <legend>Categoría principal</legend>
+                    <label>
+                        <input type="radio" name="categoria" value="tecnica" required>
+                        Problema técnico
+                    </label>
+                    <label>
+                        <input type="radio" name="categoria" value="organizacion" required>
+                        Problema de organización
+                    </label>
+                    <label>
+                        <input type="radio" name="categoria" value="misterio" required>
+                        Problema inexplicable
+                    </label>
+                </fieldset>
+                <div class="campo campo-check">
+                    <label>
+                        <input type="checkbox" name="declaracion" required> Confirmo que esta es mi versión de los hechos
+                    </label>
+                </div>
+                <div class="campo">
+                    <label for="excusa">Declaración completa</label>
+                    <textarea id="excusa" rows="6" minlength="20" maxlength="500" required></textarea>
+                </div>
+                <button type="submit">Validar la excusa</button>
+                <!-- <input type="button" value="Enviar"> -->
+            </form>
+        </section>
+
+        <section id="estado">
+            <div class="panel-estado">
+                <div class="dato-estado">
+                    <span class="etiqueta">Sistema</span>
+                    <span class="valor">Operativo</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Credibilidad media</span>
+                    <span class="valor">Clasificada</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Expedientes abiertos</span>
+                    <span class="valor">1</span>
+                </div>
+            </div>
+            <!-- <h2>Estado actual del sistema</h2>
+
+            <p>
+                OPERATIVO · Preparado para recibir nuevas excusas.
+            </p>
+
+            <p>
+                Índice de credibilidad medio del trimestre: información clasificada.
+            </p> -->
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Excusómetro Molón · Ciencia, rigor y sospechas desde 2026.</p>
+
+        <a href="https://github.com/mariapla/Excusometro-FUAB" target="_blank">
+            Código fuente en GitHub
+        </a>
+    </footer>
+    <div class="aviso-sistema">
+        Sistema operativo - Vigilancia activada
+    </div>
+
+</body>
+
+</html>
